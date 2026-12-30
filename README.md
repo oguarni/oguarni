@@ -28,7 +28,7 @@ My professional QA work was on a tax and billing ERP at PRECISA Software (May–
 
 > **The problem:** a rule-based scanner only catches what it already knows. Misconfiguration is one of the leading causes of cloud breaches, and the average breach cost **$4.99M** in IBM's [*Cost of a Data Breach 2026*](https://www.ibm.com/reports/data-breach).
 
-Hybrid security scanner for Terraform: **11 deterministic rules** + an Isolation Forest trained on **35,594 real feature vectors** mined from the Terraform Registry and public GitHub.
+Hybrid security scanner for Terraform: **11 deterministic rules** + an Isolation Forest trained on **35,294 real feature vectors** mined from the Terraform Registry and public GitHub.
 
 **Quality** — 200+ pytest cases · 82%+ line coverage · Pylint 10.00/10 · 0 Bandit/Flake8/Mypy · SARIF v2.1.0 for GitHub Code Scanning. The CI gate fails the build if coverage falls below its recorded floor, which only moves up, if Pylint drops under 10.00, or if Bandit, Flake8 or Mypy report anything. Run `make quality-gate` for the exact figures; it writes them to `gate-metrics.json`.
 
@@ -79,7 +79,7 @@ Meu trabalho profissional em QA foi num ERP fiscal, na PRECISA Software (mai–a
 
 > **O problema:** um scanner baseado em regras só pega o que já tem regra. Configuração incorreta está entre as principais causas de violações em nuvem, e a violação média custou **US$ 4,99 milhões** no [*Cost of a Data Breach 2026*](https://www.ibm.com/reports/data-breach) da IBM.
 
-Scanner híbrido de segurança para Terraform: **11 regras determinísticas** + Isolation Forest treinado sobre **35.594 vetores reais** extraídos do Terraform Registry e do GitHub público.
+Scanner híbrido de segurança para Terraform: **11 regras determinísticas** + Isolation Forest treinado sobre **35.294 vetores reais** extraídos do Terraform Registry e do GitHub público.
 
 **Qualidade** — 200+ casos pytest · 82%+ de cobertura de linhas · Pylint 10,00/10 · 0 Bandit/Flake8/Mypy · SARIF v2.1.0 para o GitHub Code Scanning. O gate de CI reprova o build se a cobertura cair abaixo do piso registrado, que só sobe, se o Pylint ficar abaixo de 10,00 ou se Bandit, Flake8 ou Mypy acusarem qualquer achado. Rode `make quality-gate` para ver os números exatos; ele grava tudo no `gate-metrics.json`.
 
